@@ -58,11 +58,11 @@ export function EditorDialog({
           ) : null}
         </DialogHeader>
 
-        {children ? (
+        {children != null ? (
           <div className="text-sm text-copy-secondary">{children}</div>
         ) : null}
 
-        {footer ? (
+        {footer != null ? (
           <DialogFooter className="-mx-6 -mb-6 mt-1 rounded-b-3xl border-t border-surface-border bg-elevated/60 px-6 py-4">
             {footer}
           </DialogFooter>
